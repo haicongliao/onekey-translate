@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "lokalise": {
+      "command": "npx",
+      "args": ["-y", "@yikzero/lokalise-mcp"],
+      "env": {
+        "LOKALISE_API_KEY": "your_lokalise_api_key_here",
+        "DEFAULT_PROJECT_ID": "your_project_id_here",
+        "PLATFORMS": "ios,android,web,other"
+      }
+    }
+  }
+}
