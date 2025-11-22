@@ -1,0 +1,25 @@
+{
+  "key": "dexmarket::pro_mode",
+  "platforms": ["ios", "android", "web", "other"],
+  "translations": {
+    "en": "Pro mode",
+    "bn": "প্রো মোড",
+    "zh-Hans": "专业模式",
+    "zh-Hant": "專業模式",
+    "zh-HK": "專業模式",
+    "fr": "Mode Pro",
+    "de": "Pro-Modus",
+    "hi": "प्रो मोड",
+    "id": "Mode Pro",
+    "it": "Modalità Pro",
+    "ja": "Pro モード",
+    "ko": "프로 모드",
+    "pt": "Modo Pro",
+    "pt-BR": "Modo Pro",
+    "ru": "Режим Pro",
+    "es": "Modo Pro",
+    "th": "โหมด Pro",
+    "uk": "Режим Pro",
+    "vi": "Chế độ Pro"
+  }
+}
